@@ -1,3 +1,4 @@
+import re
 import sys
 from pathlib import Path
 
@@ -47,7 +48,9 @@ def test_whole_word_only():
 
 def test_all_published_articles_respect_constraint():
     for p in ARTICLES_DIR.glob("*.md"):
-        assert forbidden_hits(p.read_text(encoding="utf-8"), ED["blocklist"]) == [], p.name
+        # gli URL delle fonti sono slug di terzi (es. "papa-e-ferrero" per "papà"): non sono testo pubblicato
+        text = re.sub(r"https?://[^\s\"]+", "", p.read_text(encoding="utf-8"))
+        assert forbidden_hits(text, ED["blocklist"]) == [], p.name
 
 
 def test_user_message_has_techniques_and_avoid_list():
