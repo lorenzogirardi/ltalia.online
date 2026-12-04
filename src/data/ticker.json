@@ -1,5 +1,17 @@
 [
   {
+    "text": "Cassiera chiede la tessera fedeltà: cliente convoca il notaio per l'autentica",
+    "added": "2026-12-04T18:26:45+01:00"
+  },
+  {
+    "text": "Bar cambia la password del wi-fi: clienti chiedono un referendum confermativo",
+    "added": "2026-12-04T18:26:45+01:00"
+  },
+  {
+    "text": "Impiegato di banca salutato con cortesia: cliente chiede il tariffario delle gentilezze",
+    "added": "2026-12-04T18:26:45+01:00"
+  },
+  {
     "text": "Treno arriva con due minuti di anticipo: macchinista convocato per eccesso di puntualità",
     "added": "2026-12-04T09:24:26+01:00"
   },
@@ -106,17 +118,5 @@
   {
     "text": "Supermercato apre cassa veloce: cliente chiede di potersi fermare a pensare",
     "added": "2026-11-12T23:53:16+01:00"
-  },
-  {
-    "text": "Sciopero dei treni rinviato: pendolari chiedono il rimborso del disagio non goduto",
-    "added": "2026-11-12T18:34:34+01:00"
-  },
-  {
-    "text": "Portiere lava le scale di lunedì: condomini convocano assemblea per il colpo di teatro",
-    "added": "2026-11-12T18:34:34+01:00"
-  },
-  {
-    "text": "Tariffa rifiuti invariata per il terzo anno: utente scrive al Comune per segnalare l'errore",
-    "added": "2026-11-12T18:34:34+01:00"
   }
 ]
