@@ -1,5 +1,17 @@
 [
   {
+    "text": "Il citofono suona due volte: il condominio convoca un'assemblea straordinaria",
+    "added": "2026-12-19T16:53:49+01:00"
+  },
+  {
+    "text": "Bolletta del gas: la voce 'conguaglio' chiede un colloquio con l'utente",
+    "added": "2026-12-19T16:53:49+01:00"
+  },
+  {
+    "text": "Treno in orario: la stazione chiede di verificare il dato",
+    "added": "2026-12-19T16:53:49+01:00"
+  },
+  {
     "text": "Semaforo giallo di 3 secondi: la coda chiede di essere conteggiata come un solo veicolo",
     "added": "2026-12-19T12:01:06+01:00"
   },
@@ -106,17 +118,5 @@
   {
     "text": "Stampante segnala 'carta assente' con il cassetto pieno: invia una lettera di scuse",
     "added": "2026-12-15T08:58:01+01:00"
-  },
-  {
-    "text": "Zia manda gli auguri con tre giorni d'anticipo: famiglia organizza il turno di guardia",
-    "added": "2026-12-14T11:43:18+01:00"
-  },
-  {
-    "text": "La password scade tra 90 giorni: l'ufficio organizza la veglia per il cambio",
-    "added": "2026-12-14T11:43:18+01:00"
-  },
-  {
-    "text": "Il meteo annuncia pioggia: il vicino bagna le piante per non smentirlo",
-    "added": "2026-12-14T11:43:18+01:00"
   }
 ]
