@@ -1,5 +1,17 @@
 [
   {
+    "text": "Semaforo giallo di 3 secondi: la coda chiede di essere conteggiata come un solo veicolo",
+    "added": "2026-12-19T12:01:06+01:00"
+  },
+  {
+    "text": "La bilancia del bagno segna due etti in meno: l'utente chiede che venga messo a verbale",
+    "added": "2026-12-19T12:01:06+01:00"
+  },
+  {
+    "text": "La tessera fedeltà compie dieci anni: il supermercato le chiede un documento",
+    "added": "2026-12-19T12:01:06+01:00"
+  },
+  {
     "text": "Il bar introduce il caffè a tempo: chi lo beve in 30 secondi ha il resto",
     "added": "2026-12-19T01:28:04+01:00"
   },
@@ -106,17 +118,5 @@
   {
     "text": "Il meteo annuncia pioggia: il vicino bagna le piante per non smentirlo",
     "added": "2026-12-14T11:43:18+01:00"
-  },
-  {
-    "text": "Ufficio adotta il modulo per richiedere il modulo necessario alla richiesta del modulo",
-    "added": "2026-12-14T00:08:43+01:00"
-  },
-  {
-    "text": "Il calendario della cucina segna il 32 gennaio: la famiglia chiede il giorno di recupero",
-    "added": "2026-12-14T00:08:43+01:00"
-  },
-  {
-    "text": "La fila alle poste elegge il proprio rappresentante: il numero 47 chiede il seggio",
-    "added": "2026-12-14T00:08:43+01:00"
   }
 ]
