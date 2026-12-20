@@ -1,5 +1,17 @@
 [
   {
+    "text": "Il parcheggio è libero ma il cartello dice 'occupato': il cartello si scusa e si sposta",
+    "added": "2026-12-20T09:02:23+01:00"
+  },
+  {
+    "text": "Lo scontrino non esce senza ricevuta: la ricevuta non esce senza scontrino",
+    "added": "2026-12-20T09:02:23+01:00"
+  },
+  {
+    "text": "Il latte scade domani: il latte chiede una proroga per motivi di studio",
+    "added": "2026-12-20T09:02:23+01:00"
+  },
+  {
     "text": "Per ritirare il pacco serve il codice che arriva con il pacco: il pacco è in giacenza",
     "added": "2026-12-20T00:00:23+01:00"
   },
@@ -106,17 +118,5 @@
   {
     "text": "Call center risponde subito: l'utente chiede di essere richiamato più tardi",
     "added": "2026-12-16T23:38:10+01:00"
-  },
-  {
-    "text": "Il verde dura tre secondi: la fila organizza una staffetta con cambio obbligatorio",
-    "added": "2026-12-16T15:52:45+01:00"
-  },
-  {
-    "text": "Distributore di caffè accetta solo centesimi: il reparto accende un mutuo collettivo",
-    "added": "2026-12-16T15:52:45+01:00"
-  },
-  {
-    "text": "Bar espone il cartello 'torna subito' dal 2018: i clienti chiedono il numero di pratica",
-    "added": "2026-12-16T15:52:45+01:00"
   }
 ]
