@@ -1,5 +1,17 @@
 [
   {
+    "text": "Il barista dice 'il solito': il cliente chiede di visionare il contratto",
+    "added": "2027-01-02T18:24:05+01:00"
+  },
+  {
+    "text": "Il citofono funziona: l'amministratore chiede di non diffondere il video",
+    "added": "2027-01-02T18:24:05+01:00"
+  },
+  {
+    "text": "La stampante finisce la carta: l'ufficio chiede un'indagine indipendente",
+    "added": "2027-01-02T18:24:05+01:00"
+  },
+  {
     "text": "Il parente dice \"ti disturbo cinque minuti\": sullo schermo parte il conto alla rovescia",
     "added": "2027-01-02T11:50:40+01:00"
   },
@@ -106,17 +118,5 @@
   {
     "text": "Il citofono del condominio chiede il codice fiscale prima di aprire: il postino si arrende",
     "added": "2026-12-29T09:18:11+01:00"
-  },
-  {
-    "text": "Fornaio apre alle 6:01 invece delle 6:00: il paese chiede un referendum",
-    "added": "2026-12-29T01:48:16+01:00"
-  },
-  {
-    "text": "Il centralino risponde al secondo squillo: l'utente sospetta un errore di persona",
-    "added": "2026-12-29T01:48:16+01:00"
-  },
-  {
-    "text": "L'idraulico arriva puntuale: la famiglia chiede di verificare l'identità",
-    "added": "2026-12-29T01:48:16+01:00"
   }
 ]
